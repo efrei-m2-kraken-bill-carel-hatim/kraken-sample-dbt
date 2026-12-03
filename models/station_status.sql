@@ -12,5 +12,4 @@ select
         bikes_available * 1.0 / (bikes_available + docks_available), 2
     ) as fill_rate
 from {{ ref('stg_stations') }}
---ici pour tester
 where bikes_available + docks_available > 0
